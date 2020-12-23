@@ -20,27 +20,25 @@ These instructions explain how to run the wiki locally and reload it back to a G
 
     * Change into the project folder, eg: `E:\source\repo\OSPController.wiki`
 
-    **`.requirements.txt` not working - use https://github.com/flywire/mkdocs/wiki/Development#environment-setup to install packages**
-
-    Remove old folder if it exists:
+    * Remove old folder if it exists:
 
       * linux: `rm -r .venv/`
       * windows: `rd /Q /S .venv`
 
-    Setup virtual environment:
+    * Setup virtual environment:
 
-    ```
-    python -m venv .venv
-    .\.venv\Scripts\activate
-    ```
+      ```
+      python -m venv .venv
+      .\.venv\Scripts\activate
+      ```
 
-    Install packages with `.requirements.txt` - **not working, use https://github.com/flywire/mkdocs/wiki/Development#Install-packages**
+    * Install packages with `.requirements.txt` - **not working, use https://github.com/flywire/mkdocs/wiki/Development#Install-packages**
 
-    ```
-    pip install -r .requirements.txt
-    ```
+      ```
+      pip install -r .requirements.txt
+      ```
 
-    When you are finished run `.\.venv\Scripts\deactivate`
+    * When you are finished run `.\.venv\Scripts\deactivate`
 
 1. In the project directory: `mkdocs serve`, open your browser and go to `http://127.0.0.1:8000/`
 
