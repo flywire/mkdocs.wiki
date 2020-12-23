@@ -20,42 +20,37 @@ These instructions explain how to run the wiki locally and reload it back to a G
 
     * Change into the project folder, eg: `E:\source\repo\OSPController.wiki`
 
-    **This section not working - use https://github.com/flywire/mkdocs/wiki/Development/_edit#environment-setup**
+    **`.requirements.txt` not working - use https://github.com/flywire/mkdocs/wiki/Development/_edit#environment-setup to install packages**
 
-    Setup virtual environment easily with `requirements.txt`:
+    Remove old folder if it exists:
+
+      * linux: `rm -r .venv/`
+      * windows: `rd /Q /S .venv`
+
+    Setup virtual environment:
 
     ```
-    rm -r .venv/                           # Nuke the old environment if it exists
+    python -m venv .venv
+    .\.venv\Scripts\activate
     ```
 
+    Install packages with `.requirements.txt` - **not working, use https://github.com/flywire/mkdocs/wiki/Development#Install-packages**
+
     ```
-    python -m venv .venv                   # Make a blank new one
-    cd .venv\Scripts
-    activate
-    pip install -r ..\..\.requirements.txt # Re-installs dependencies
+    pip install -r .requirements.txt
     ```
 
-    When you are finished run `deactivate`
+    When you are finished run `.\.venv\Scripts\deactivate`
 
-1. In the project directory" `mkdocs serve`, open your browser and go to `http://127.0.0.1:8000/`
+1. In the project directory: `mkdocs serve`, open your browser and go to `http://127.0.0.1:8000/`
 
     As changed files are saved they will be updated in your browser.
 
 -----
 
-## Environment setup
+## Install packages
 
-The environment was setup by creating a python virtual environment installing the required packages:
-
-Create virtual environment:
-
-```
-python -m venv .venv
-cd .venv\Scripts
-activate
-```
-
-Install packages:
+Setup python virtual environment then:
 
 ```
 pip install git+https://github.com//flywire/mkdocs@GitHub-wiki
