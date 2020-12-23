@@ -20,23 +20,26 @@ These instructions explain how to run the wiki locally and reload it back to a G
 
     * Change into the project folder, eg: `E:\source\repo\OSPController.wiki`
 
+    **This section not working - use https://github.com/flywire/mkdocs/wiki/Development/_edit#environment-setup**
+
     Setup virtual environment easily with `requirements.txt`:
 
-        ```
-        rm -r venv/                           # Nukes the old environment if it exists
-        python3 -m venv venv/                 # Makes a blank new one
-        pip install -r requirements.txt       # Re-installs dependencies
-        ```
+    ```
+    rm -r .venv/                           # Nuke the old environment if it exists
+    ```
+
+    ```
+    python -m venv .venv                   # Make a blank new one
+    cd .venv\Scripts
+    activate
+    pip install -r ..\..\.requirements.txt # Re-installs dependencies
+    ```
 
     When you are finished run `deactivate`
 
 1. In the project directory" `mkdocs serve`, open your browser and go to `http://127.0.0.1:8000/`
 
     As changed files are saved they will be updated in your browser.
-
-1. Push changes back to the repository with git:
-
-    `git push https://github.com/opensolarproject/OSPController.wiki.git`
 
 -----
 
@@ -47,8 +50,8 @@ The environment was setup by creating a python virtual environment installing th
 Create virtual environment:
 
 ```
-python -m venv venv
-cd venv\Scripts
+python -m venv .venv
+cd .venv\Scripts
 activate
 ```
 
@@ -61,7 +64,7 @@ pip install git+https://github.com/cmitu/mkdocs-altlink-plugin/
 
 Save the environment:
 
-`pip freeze > requirements.txt`
+`pip freeze > .requirements.txt`
 
 -----
 
@@ -78,4 +81,6 @@ If you'd like to change the source code then:
 
 1. git commit changes
 
-1. git push updates
+1. Push changes back to the repository with git:
+
+    `git push https://github.com/opensolarproject/OSPController.wiki.git`
