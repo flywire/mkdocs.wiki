@@ -32,8 +32,7 @@ These instructions explain how to run the wiki locally and reload it back to a G
       .\.venv\Scripts\activate
       ```
 
-    * Install packages with `.requirements.txt` - **not working, use https://github.com/flywire/mkdocs/wiki/Development#Install-packages**
-
+    * Install packages with `.requirements.txt`
       ```
       pip install -r .requirements.txt
       ```
@@ -57,7 +56,18 @@ pip install git+https://github.com/cmitu/mkdocs-altlink-plugin/
 
 Save the environment:
 
-`pip freeze > .requirements.txt`
+```
+pip freeze > .requirements.txt
+```
+
+Replace lines for packages installed from GitHub:
+
+```
+...
+git+git://github.com/flywire/mkdocs@GitHub-wiki#egg=mkdocs
+git+git://github.com/cmitu/mkdocs-altlink-plugin#egg=mkdocs-altlink-plugin
+...
+```
 
 -----
 
