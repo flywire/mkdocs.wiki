@@ -47,14 +47,14 @@ These instructions explain how to run the wiki locally and reload it back to a G
 
 ## Install packages
 
-Setup python virtual environment then:
+Setup python virtual environment then [install packages](https://pip.pypa.io/en/stable/reference/pip_install/#git):
 
 ```
 pip install git+https://github.com//flywire/mkdocs@GitHub-wiki
 pip install git+https://github.com/cmitu/mkdocs-altlink-plugin/
 ```
 
-Save the environment:
+Save the environment [*](https://github.com/pypa/pip/pull/7612#issue-364531569):
 
 ```
 pip freeze > .requirements.txt
