@@ -64,8 +64,8 @@ Replace lines for packages installed from GitHub:
 
 ```
 ...
-git+git://github.com/flywire/mkdocs@GitHub-wiki#egg=mkdocs
-git+git://github.com/cmitu/mkdocs-altlink-plugin#egg=mkdocs-altlink-plugin
+git+https://github.com/flywire/mkdocs@GitHub-wiki#egg=mkdocs
+git+https://github.com/cmitu/mkdocs-altlink-plugin#egg=mkdocs-altlink-plugin
 ...
 ```
 
